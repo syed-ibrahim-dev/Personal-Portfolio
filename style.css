@@ -985,3 +985,11 @@ h1, h2, h3, h4, .logo span {
     transform: translateY(-12px) rotate(2deg);
   }
 }
+
+/* NEXORA project action spacing */
+.nexora-project .project-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
